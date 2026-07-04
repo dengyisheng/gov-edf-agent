@@ -6,9 +6,6 @@ __pycache__/
 venv/
 .env
 
-# 工具二进制（--fetch-wdi 下载）
-tools/wdi-simple.exe
-
 # 本地指针缓存
 .cache/
 
