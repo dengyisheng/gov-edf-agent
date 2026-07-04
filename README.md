@@ -141,7 +141,7 @@ gov-edf-agent/
 ├── demo.py                 # CLI 入口
 ├── requirements.txt
 ├── tools/
-│   └── wdi-simple.exe      # libwdi 命令行工具（--fetch-wdi 下载，gitignore）
+│   └── wdi-simple.exe      # libwdi 命令行工具（已随仓库提供，也可用 --fetch-wdi 更新）
 └── aoa_hid/
     ├── constants.py        # AOA 协议常量、鼠标 Report Descriptor
     ├── protocol.py         # AoaSession：模式切换、HID 注册与事件
